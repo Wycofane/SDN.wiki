@@ -2,6 +2,8 @@ Welcome to the SDN wiki!
 
 In order to use this Software, you have to create a file: "sensitiveData.py".
 
+Path: /Code/sensitiveData.py
+
 Layout of sensitiveData.py:
 
 
