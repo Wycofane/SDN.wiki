@@ -1,6 +1,6 @@
 Welcome to the SDN wiki!
 
-In order to use this Software, you have to create a file: "sensitiveData.py".
+In order to use this Software, you have to create a file named: "sensitiveData.py".
 
 Path: /Code/sensitiveData.py
 
@@ -10,7 +10,7 @@ Layout of sensitiveData.py:
 ```
 dbUsername = "user"
 dbPassword = "password"
-dbHostIP = "i.p.a.ddress"
+dbHostIP = "A.B.C.D"
 db = "users"
 vmanage_ip = "sandboxIPorURL"
 username = "devnetuser"
