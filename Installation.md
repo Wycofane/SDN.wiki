@@ -11,4 +11,4 @@ you have to follow these instructions:
 
 
 2. Start the main.py:
-      * The main.py contains the core, execute this file to start
+      * The __init__.py contains the core, execute this file to start
